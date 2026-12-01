@@ -1,8 +1,8 @@
 {
   "Title-ID": "0004000009072700",
   "Product-Code": "CTR-P-3CIA",
-  "Banner": "gilla3ds.png",
+  "Banner": "banner.png",
   "Input": "gilla3ds.3dsx",
   "Output": "gilla3ds.cia",
-  "Bnr_audio": "gilla3ds.wav"
+  "Bnr_audio": "audio.wav"
 }
