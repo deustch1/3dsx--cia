@@ -44,7 +44,7 @@ jobs:
             exit 1
           fi
           ./bannertool makebanner -i "$BANNER" -a "$AUDIO" -o banner.bnr
-          ./cxitool -i icon.smdh -b banner.bnr -t "$TID" -c "$CODE" "$INPUT" temp.cxi
+          ./cxitool -s icon.smdh -b banner.bnr -t "$TID" -c "$CODE" "$INPUT" temp.cxi
           ./makerom -f cia -o "$OUTPUT" -target t -i temp.cxi:0:0 -ignoresign
           rm -f temp.cxi banner.bnr
 
