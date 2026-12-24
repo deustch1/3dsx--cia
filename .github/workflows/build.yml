@@ -43,7 +43,7 @@ jobs:
             echo "Error: banner must be 256x128 pixels, got ${WIDTH}x${HEIGHT}"
             exit 1
           fi
-          ./bannertool makebanner -ci "$BANNER" -a "$AUDIO" -o banner.bnr
+          ./bannertool makebanner -i "$BANNER" -a "$AUDIO" -o banner.bnr
           ./cxitool -b banner.bnr -t "$TID" -c "$CODE" "$INPUT" temp.cxi
           ./makerom -f cia -o "$OUTPUT" -target t -i temp.cxi:0:0 -ignoresign
           rm -f temp.cxi banner.bnr
